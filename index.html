@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TimeTravel Agency</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="top-nav" id="navbar">
+    <div class="brand">TimeTravel Agency</div>
+    <nav class="menu">
+      <a href="#home">Accueil</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#chatbot">Chatbot</a>
+      <a href="#booking">Réservation</a>
+      <a href="#faqs">FAQ</a>
+    </nav>
+    <button class="btn btn-primary" id="open-chat">Agent IA</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="video-wrap" aria-hidden="true">
+        <video autoplay muted loop playsinline preload="metadata" class="bg-video" poster="assets/images/hero-bg.svg">
+          <source src="assets/videos/hero-temporal-intro.mp4" type="video/mp4" />
+          <source src="https://cdn.coverr.co/videos/coverr-futuristic-cyber-city-5188/1080p.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero-content">
+        <h1 data-aos="fade-up" data-aos-delay="120" data-aos-duration="700">Voyagez hors du temps</h1>
+        <p data-aos="fade-up" data-aos-delay="220" data-aos-duration="700">3 époques exceptionnelles, 1 agence pour vivre l’histoire en immersion totale.</p>
+        <a href="#destinations" class="btn btn-secondary" data-aos="zoom-in" data-aos-delay="320" data-aos-duration="650">Découvrir les Mondes</a>
+      </div>
+    </section>
+
+    <section id="about" class="section" data-aos="fade-up" data-aos-duration="700">
+      <h2>Qui sommes-nous ?</h2>
+      <p>TimeTravel Agency propose une expérience premium de voyages temporels assistée par IA : conseils personnalisés, planification réaliste et réservation sécurisée.</p>
+      <div class="kpi-grid">
+        <div class="kpi"><span>3</span>Destinations</div>
+        <div class="kpi"><span>24/7</span>Agent IA</div>
+        <div class="kpi"><span>100%</span>Satisfaction conceptuelle</div>
+      </div>
+    </section>
+
+    <section id="destinations" class="section" data-aos="fade-up" data-aos-duration="700">
+      <div class="section-header">
+        <h2>Nos Destinations Temporelles</h2>
+        <p>Choisissez votre période, personnalisez votre aventure et partez en toute confiance.</p>
+      </div>
+      <div class="card-grid">
+        <article class="destination-card" data-dest="Crétacé" data-aos="fade-up" data-aos-delay="80" data-aos-duration="700">
+          <img src="assets/images/CretaceFormatCarre.jpg" alt="Crétacé" loading="lazy" />
+          <div class="card-body">
+            <h3>Crétacé</h3>
+            <p>Rencontrez des dinosaures majestueux, explorez forêts préhistoriques et cassez les codes de la science-fiction.</p>
+            <div class="tag">Aventure</div>
+            <a href="#booking" class="btn btn-card" data-destination="Crétacé">Réserver</a>
+          </div>
+        </article>
+
+        <article class="destination-card" data-dest="Paris 1889" data-aos="fade-up" data-aos-delay="150" data-aos-duration="700">
+          <img src="assets/images/ParisFormatCarre.jpg" alt="Paris 1889" loading="lazy" />
+          <div class="card-body">
+            <h3>Paris 1889</h3>
+            <p>Festival universel et Tour Eiffel flambant neuve. Balade en calèche, salons littéraires, soirées Belle Époque.</p>
+            <div class="tag">Culture</div>
+            <a href="#booking" class="btn btn-card" data-destination="Paris 1889">Réserver</a>
+          </div>
+        </article>
+
+        <article class="destination-card" data-dest="Florence 1504" data-aos="fade-up" data-aos-delay="220" data-aos-duration="700">
+          <img src="assets/images/FlorenceFormatCarre.jpg" alt="Florence 1504" loading="lazy" />
+          <div class="card-body">
+            <h3>Florence 1504</h3>
+            <p>Renaissance italienne, atelier de Michel-Ange, galeries d’art, soirées de mécènes et secrets architecturaux.</p>
+            <div class="tag">Art</div>
+            <a href="#booking" class="btn btn-card" data-destination="Florence 1504">Réserver</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="chatbot" class="section chatbot-section" data-aos="fade-up" data-aos-duration="700">
+      <h2>Agent Conversationnel IA</h2>
+      <p>Posez vos questions, recevez des recommandations instantanées.</p>
+      <div class="chat-container" id="chat-container">
+        <div class="chat-window" id="chat-window"></div>
+        <form id="chat-form" class="chat-form">
+          <input type="text" id="user-input" placeholder="Salut, je veux voyager dans le temps..." autocomplete="off" required />
+          <button class="btn btn-primary" type="submit">Envoyer</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="quiz" class="section" data-aos="fade-up" data-aos-duration="700">
+      <h2>Quiz destination personnalisée</h2>
+      <p>Répondez à 4 questions et découvrez votre époque idéale.</p>
+      <form id="recommendation-quiz" class="booking-form">
+        <div class="form-row">
+          <label for="q1">1) Quel type d'expérience recherchez-vous ?</label>
+          <select id="q1" required>
+            <option value="">Choisir...</option>
+            <option value="culture">Culturelle et artistique</option>
+            <option value="aventure">Aventure et nature</option>
+            <option value="elegance">Élégance et raffinement</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="q2">2) Votre période préférée ?</label>
+          <select id="q2" required>
+            <option value="">Choisir...</option>
+            <option value="moderne">Histoire moderne (XIXe-XXe siècle)</option>
+            <option value="ancien">Temps anciens et origines</option>
+            <option value="renaissance">Renaissance et classicisme</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="q3">3) Vous préférez :</label>
+          <select id="q3" required>
+            <option value="">Choisir...</option>
+            <option value="urbain">L'effervescence urbaine</option>
+            <option value="sauvage">La nature sauvage</option>
+            <option value="architecture">L'art et l'architecture</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="q4">4) Votre activité idéale :</label>
+          <select id="q4" required>
+            <option value="">Choisir...</option>
+            <option value="monuments">Visiter des monuments</option>
+            <option value="faune">Observer la faune</option>
+            <option value="musees">Explorer des musées</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" type="submit">Obtenir ma recommandation</button>
+        <div id="quiz-result" class="status"></div>
+      </form>
+    </section>
+
+    <section id="booking" class="section" data-aos="fade-up" data-aos-duration="700">
+      <h2>Réservation et planification</h2>
+      <p>Select your temporal destination and configure your escapade.</p>
+      <form id="booking-form" class="booking-form">
+        <div class="form-row">
+          <label for="destination">Destination</label>
+          <select id="destination" required>
+            <option value="">Choisir...</option>
+            <option value="Paris 1889">Paris 1889</option>
+            <option value="Crétacé">Crétacé</option>
+            <option value="Florence 1504">Florence 1504</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="start-date">Date de départ</label>
+          <input type="date" id="start-date" required />
+        </div>
+        <div class="form-row">
+          <label for="end-date">Date de retour</label>
+          <input type="date" id="end-date" required />
+        </div>
+        <div class="form-row">
+          <label for="travelers">Voyageurs</label>
+          <input type="number" id="travelers" min="1" max="10" value="1" required />
+        </div>
+        <div class="form-row">
+          <label for="preferences">Préférences</label>
+          <textarea id="preferences" rows="3" placeholder="Vegan, luxe, aventure, culture..."></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Confirmer la réservation</button>
+        <div id="booking-status" class="status"></div>
+      </form>
+    </section>
+
+    <section id="faqs" class="section" data-aos="fade-up" data-aos-duration="700">
+      <h2>FAQ Automatisée</h2>
+      <div class="faq-search">
+        <input type="text" id="faq-query" placeholder="Tapez une question... ex: restrictions, sécurité" />
+        <button class="btn btn-secondary" id="faq-btn">Rechercher</button>
+      </div>
+      <div id="faq-result" class="faq-result"></div>
+      <ul class="faq-list">
+        <li><strong>Question :</strong> Comment fonctionnent les portails ?<br><strong>Réponse :</strong> Nos portails temporels sont stabilisés par IA et supervisés par un chef de mission. La sécurité est prioritaire.</li>
+        <li><strong>Question :</strong> Faut-il un vaccin spécial ?<br><strong>Réponse :</strong> Aucun vaccin temporel n’est requis, mais un briefing médical est fourni avant chaque départ.</li>
+        <li><strong>Question :</strong> Puis-je revenir plus tôt ?<br><strong>Réponse :</strong> Oui, notre technologie ajuste le retour selon votre package.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 TimeTravel Agency - Immersion et sécurité temporelle</p>
+    <div class="social"><a href="#">Twitter</a><a href="#">LinkedIn</a><a href="#">Instagram</a></div>
+  </footer>
+
+  <button class="chat-widget-toggle" id="chat-widget-toggle" aria-label="Ouvrir le chatbot" aria-expanded="false">
+    💬
+  </button>
+  <section class="chat-widget" id="chat-widget" aria-hidden="true">
+    <div class="chat-widget-header">
+      <div>
+        <strong>Assistant TimeTravel</strong>
+        <p>Conseiller voyages temporels</p>
+      </div>
+      <button class="chat-widget-close" id="chat-widget-close" aria-label="Fermer le chatbot">×</button>
+    </div>
+    <div class="chat-widget-body" id="chat-widget-body"></div>
+    <form class="chat-widget-form" id="chat-widget-form">
+      <input type="text" id="chat-widget-input" placeholder="Posez-moi vos questions sur les voyages temporels..." autocomplete="off" required />
+      <button type="submit" class="btn btn-primary">Envoyer</button>
+    </form>
+  </section>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

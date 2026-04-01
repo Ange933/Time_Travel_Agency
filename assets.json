@@ -1,0 +1,64 @@
+{
+  "hero": {
+    "video": "assets/videos/hero-temporal-intro.mp4",
+    "fallback": "assets/images/hero-bg.svg",
+    "description": "Vidéo de fond : fusion époque moderne + historique"
+  },
+  "destinations": [
+    {
+      "id": "paris-1889",
+      "name": "Paris 1889",
+      "image": "assets/images/ParisFormatCarre.jpg",
+      "thumbnail": "assets/images/ParisFormatCarre.jpg",
+      "description": "Festival universel, Tour Eiffel, Belle Époque"
+    },
+    {
+      "id": "cretace",
+      "name": "Crétacé",
+      "image": "assets/images/CretaceFormatCarre.jpg",
+      "thumbnail": "assets/images/CretaceFormatCarre.jpg",
+      "description": "Dinosaures, forêts préhistoriques, aventure"
+    },
+    {
+      "id": "florence-1504",
+      "name": "Florence 1504",
+      "image": "assets/images/FlorenceFormatCarre.jpg",
+      "thumbnail": "assets/images/FlorenceFormatCarre.jpg",
+      "description": "Renaissance italienne, Michel-Ange, art"
+    }
+  ],
+  "placeholders": {
+    "note": "Les images ci-dessus utilisent Unsplash en production. Remplacer par des visuels du projet TimeTravel Agency",
+    "current": {
+      "paris": "https://images.unsplash.com/photo-1529323166433-31d4e1c6c451?auto=format&fit=crop&w=900&q=80",
+      "cretace": "https://images.unsplash.com/photo-1526481280694-3d8d8c37ff4f?auto=format&fit=crop&w=900&q=80",
+      "florence": "https://images.unsplash.com/photo-1526045612212-70caf35c14df?auto=format&fit=crop&w=900&q=80"
+    }
+  },
+  "uploadOptions": [
+    {
+      "service": "Imgur",
+      "link": "https://imgur.com",
+      "free": true,
+      "note": "Upload + copier lien direct"
+    },
+    {
+      "service": "Cloudinary",
+      "link": "https://cloudinary.com",
+      "free": true,
+      "note": "25 GB gratuit, CDN global"
+    },
+    {
+      "service": "Supabase Storage",
+      "link": "https://supabase.com",
+      "free": true,
+      "note": "Backend intégré + API"
+    },
+    {
+      "service": "GitHub",
+      "link": "https://github.com",
+      "free": true,
+      "note": "Directement dans le repo"
+    }
+  ]
+}
