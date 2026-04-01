@@ -57,7 +57,7 @@ body {
 .hero::after { content:''; position:absolute; inset:0; background: linear-gradient(180deg, rgba(2,10,28,.06), rgba(4,5,11,.35) 55%); }
 .hero-content {
   position:absolute;
-  top: 62px;
+  top: 20px;
   left: 50%;
   z-index:2;
   width: min(760px, calc(100% - 2rem));
@@ -65,7 +65,7 @@ body {
   padding: .75rem .9rem;
   transform: translateX(-50%);
   border-radius: 14px;
-  background: linear-gradient(180deg, rgba(4, 8, 18, 0.46), rgba(4, 8, 18, 0.7));
+  background: linear-gradient(180deg, rgba(4, 8, 18, 0.20), rgba(4, 8, 18, 0.3));
   border: 1px solid rgba(255,255,255,.14);
   backdrop-filter: blur(8px);
   text-align: center;
